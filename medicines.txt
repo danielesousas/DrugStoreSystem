@@ -1,0 +1,3 @@
+aspirin 100mg, 10, bottle
+vitamin c, 5, bottle
+dipirone, 20, bottle
